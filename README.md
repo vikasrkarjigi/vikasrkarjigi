@@ -6,7 +6,9 @@
 
 <p align="center">
   <a href="https://vkarjigi-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/vikasrkarjigi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  &nbsp;&nbsp;&nbsp;
   <a href="mailto:vikasravikarjigi26@gmail.com"><img src="https://img.shields.io/badge/Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
@@ -21,17 +23,29 @@ Also, OpsLens, the project I built for the **Anthropic Claude Builders Hackathon
 ### How I got here
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {
+  'fontSize': '15px',
+  'cScale0': '#6366F1', 'cScaleLabel0': '#FFFFFF',
+  'cScale1': '#0EA5E9', 'cScaleLabel1': '#FFFFFF',
+  'cScale2': '#10B981', 'cScaleLabel2': '#FFFFFF',
+  'cScale3': '#F59E0B', 'cScaleLabel3': '#1F2937',
+  'cScale4': '#F43F5E', 'cScaleLabel4': '#FFFFFF'
+}}}%%
 timeline
-    title From Bengaluru to the Bay
-    2018 to 2022 : B.E. in Electronics and Communication at RV College of Engineering
-    2022 to 2024 : Software Engineer at Boeing in Bengaluru
-    2024 : Moved to Chicago for a Master's in Data Science at Illinois Tech
-    2025 : Machine Learning Engineer at Illinois Tech
-         : AI Engineer at Souloxy
-    2026 : AI Engineer at PerkFlow
-         : First place at the Anthropic Claude Builders Hackathon
-         : Graduated with a 4.0 GPA
-         : Data Specialist at OpenAI
+    section 🎓 Bengaluru
+        2018 to 2022 : B.E. in Electronics and Communication at RV College of Engineering
+    section ✈️ Boeing
+        2022 to 2024 : Software Engineer building backend services and search for engineers
+    section 🏙️ Chicago
+        2024 : Moved to Chicago for a Master's in Data Science at Illinois Tech
+        2025 : Machine Learning Engineer at Illinois Tech
+             : AI Engineer at Souloxy
+    section 🏆 Big year
+        2026 : AI Engineer at PerkFlow
+             : First place at the Anthropic Claude Builders Hackathon
+             : Graduated with a 4.0 GPA
+    section 🚀 Now
+        Today : Data Specialist at OpenAI
 ```
 
 ### Hiring? Pick the role you're filling 👇
