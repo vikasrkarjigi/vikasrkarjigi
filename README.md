@@ -1,67 +1,125 @@
-<h1 align="center">Hi, I'm Vikas Ravikumar Karjigi</h1>
+<h1 align="center">Hey, I'm Vikas 👋</h1>
 
 <p align="center">
-  <b>AI Engineer</b> · Agentic systems · RAG · LLM inference · Production ML and data science<br/>
-  San Francisco Bay Area · M.A.S. Data Science, Illinois Tech (GPA 4.0)
+  I build AI that has to work on a Monday morning, not just in the demo.
 </p>
 
 <p align="center">
   <a href="https://vkarjigi-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/vikasrkarjigi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:vikasravikarjigi26@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:vikasravikarjigi26@gmail.com"><img src="https://img.shields.io/badge/Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
----
+### The short version
 
-### About me
+I've spent a little over three years writing software that other people depend on. It started at Boeing, where I built backend services and a search tool that engineers used every day. Since then I've built AI agents at two startups, trained models on a GPU cluster at Illinois Tech, and right now I'm a contractor at OpenAI working with robot sensor data.
 
-I build AI systems that hold up in production: tool-calling agents, retrieval pipelines, and self-hosted LLM inference, each backed by an evaluation harness and guardrails. I have 3+ years of experience across Boeing, two AI startups, and graduate research, and I won **First Place at the Anthropic Claude Builders Hackathon 2026**.
+One thing I've learned along the way: an AI system is only as good as the way you test it. So before I trust what a model says, I build the eval set and the guardrails around it.
 
-I care about the parts of AI engineering that usually get skipped: measuring whether answers are grounded, stopping a model from taking unsafe actions, and shipping systems that other engineers can run. I enjoy working close to customers and their data, from scoping a problem through deployment.
+Also, OpsLens, the project I built for the **Anthropic Claude Builders Hackathon 2026**, took **first place**. I'm still pretty happy about that one.
 
-### Experience
+### How I got here
 
-| Role | Company | Dates |
-| --- | --- | --- |
-| Data Specialist (Contract) | OpenAI, via Apex Systems | Aug 2026 – Present |
-| AI Engineer | PerkFlow | Feb 2026 – Present |
-| AI Engineer | Souloxy | Oct 2025 – Jan 2026 |
-| Machine Learning Engineer | Illinois Institute of Technology | Jun 2025 – May 2026 |
-| Software Engineer | The Boeing Company | Aug 2022 – Jul 2024 |
+```mermaid
+timeline
+    title From Bengaluru to the Bay
+    2018 to 2022 : B.E. in Electronics and Communication at RV College of Engineering
+    2022 to 2024 : Software Engineer at Boeing in Bengaluru
+    2024 : Moved to Chicago for a Master's in Data Science at Illinois Tech
+    2025 : Machine Learning Engineer at Illinois Tech
+         : AI Engineer at Souloxy
+    2026 : AI Engineer at PerkFlow
+         : First place at the Anthropic Claude Builders Hackathon
+         : Graduated with a 4.0 GPA
+         : Data Specialist at OpenAI
+```
 
-**Highlights**
+### Hiring? Pick the role you're filling 👇
 
-- **PerkFlow:** Shipped a tool-calling Slack agent over live company data that reached **97% grounded answers** on a 403-query eval suite. Deployed **Gemma 4 on vLLM** (Modal A10G) behind an OpenAI-compatible FastAPI endpoint, growing internal AI usage **38%**. Ran a ranking A/B test that lifted feature adoption **18%**.
-- **Souloxy:** Built an agentic clinical RAG assistant with LangGraph over **8,000 guidelines** in Pinecone, cutting clinician time-to-answer **60%**. Added a guardrail agent that checks each answer against its sources, cutting hallucinations **72%**.
-- **Illinois Tech:** Forecasting models that use Mistral and Llama embeddings as features, beating LSTM baselines by **35%** across 25 walk-forward windows. Tracked 300 Optuna trials in MLflow.
-- **Boeing:** Built production Python services and ML pipelines on AWS, and a shared model evaluation framework adopted by five teams across three programs, saving **$60K a year**.
+<details>
+<summary><b>🤖 AI Engineer</b></summary>
+<br/>
 
-### Featured work
+- At **PerkFlow** I led three engineers to ship a Slack agent that answers questions from live company data. We tested it on 403 real questions, and 97% of its answers were grounded in the company's own data.
+- At **Souloxy** I built a clinical assistant over 8,000 medical guidelines. Clinicians used to spend about 8 minutes finding an answer. With the assistant it took 3.2.
+- A second agent in that assistant checks every answer against its sources before anyone sees it. That cut hallucinations by 72%.
+- I self hosted Gemma 4 with vLLM on Modal GPUs behind an OpenAI compatible API, so the team could run agent jobs on our own model. Internal AI usage went up 38%.
 
-- **OpsLens MCP** 🏆 *First Place, Anthropic Claude Builders Hackathon 2026*: a five-agent root cause analysis system for industrial incidents, built on the Model Context Protocol. A deterministic safety gateway sits between the agents and every tool call.
-- **Agentic Code Review Pipeline**: a PR reviewer built with LangGraph and MCP that combines static analysis, RAG, and issue search, and finishes each review in under 45 seconds.
+</details>
 
-**Also on my GitHub**
+<details>
+<summary><b>📊 Data Scientist</b></summary>
+<br/>
 
-- [`hindsight`](https://github.com/vikasrkarjigi/hindsight): your team's engineering history (commits, PRs, postmortems) exposed as an MCP tool, with hybrid vector and lexical search on MongoDB Atlas.
-- [`sunset`](https://github.com/vikasrkarjigi/sunset): a legacy-script modernization agent that proves a rewrite is correct by diffing outputs in isolated sandboxes.
-- [`latenseer-uq-research`](https://github.com/vikasrkarjigi/latenseer-uq-research): calibration and uncertainty research on LatenSeer (SoCC 2023) under distribution shift.
+- I ran the A/B test for a new recommendation ranking model at PerkFlow. The guardrail metrics, sample size and significance bar were all set before launch. Feature adoption went up 18%, and top 10 acceptance went up 21%.
+- At Illinois Tech I built forecasting models that use Mistral and Llama embeddings as features. Across 25 walk forward windows they beat LSTM baselines by 35%.
+- I ran 300 Optuna trials tracked in MLflow, which made experiments 61% faster.
 
-### Tech stack
+</details>
 
-| | |
+<details>
+<summary><b>🛠️ Forward Deployed Engineer</b></summary>
+<br/>
+
+Most of my work starts with someone else's messy data and a real problem: clinical guidelines at Souloxy, robot sensor data at OpenAI, maintenance documents at Boeing.
+
+- At **OpenAI** I wrote Python validation tooling on S3 for robot sensor data across 20+ collection sessions a week. Session retakes dropped by 15%.
+- I also built a TypeScript review app where an LLM flags protocol slips and odd sensor readings before a human signs off. Manual QA time dropped by 25%.
+- At **Boeing** I built a semantic search tool over 20K+ engineering documents. For 200+ engineers, finding a maintenance procedure went from 15 minutes to under one.
+
+</details>
+
+<details>
+<summary><b>🤝 Solutions Engineer</b></summary>
+<br/>
+
+- At PerkFlow I built an insights service on FastAPI with Azure OpenAI and Perplexity Sonar. It returns structured JSON with a source for every claim, and 75% of its 350 production recommendations were grounded in their citations.
+- At Boeing I packaged model evaluation and deployment into one shared framework. Five teams across three programs picked it up, and it saves about $60K a year.
+- I've mentored engineers and graduate students, and I like explaining how a system works to people who will have to live with it.
+
+</details>
+
+<details>
+<summary><b>💻 Software Engineer</b></summary>
+<br/>
+
+- At Boeing I owned 20+ FastAPI endpoints that served 6 internal apps, about 15K requests a day at 200 ms p95 and 99.9% uptime.
+- I moved a legacy batch reporting job off two on prem servers into containerized Python on AWS. It runs 85% faster and saves $40K a year.
+- I set up GitLab CI/CD that took releases from 2 days to 30 minutes, with 85% test coverage.
+- At Illinois Tech I scaled training to four V100 GPUs with PyTorch DDP and cut training time by 62%.
+
+</details>
+
+### Things I've built
+
+**OpsLens MCP** 🏆 · *First place, Anthropic Claude Builders Hackathon 2026*<br/>
+Five agents work together to find out why a piece of industrial equipment failed. They can only touch the outside world through a safety gateway written in plain Python, so the model can never talk its way past a safety rule.
+
+**Agentic Code Review Pipeline**<br/>
+A pull request reviewer built with LangGraph and MCP. It runs static analysis, searches past issues, and caught 68% of bugs across 200 real PRs. Each review takes under 45 seconds and costs about four cents.
+
+**Side projects you can poke around in**
+
+| Repo | What it is |
 | --- | --- |
-| **Agentic AI** | AI agents, multi-agent systems, tool calling, MCP, LangGraph, LangChain, RAG, LLM evaluation, guardrails |
-| **LLMs and ML** | OpenAI, Anthropic Claude, Azure OpenAI, Gemini, vLLM, Hugging Face, PyTorch, Pinecone, scikit-learn |
-| **Languages** | Python, TypeScript, SQL, Java |
-| **Backend** | FastAPI, Node.js, Next.js, React, PostgreSQL, REST APIs |
-| **Infra and MLOps** | AWS, Docker, Kubernetes, Modal, GitHub Actions, GitLab CI/CD, MLflow, Airflow, Langfuse |
+| [hindsight](https://github.com/vikasrkarjigi/hindsight) | Your team's engineering history (commits, PRs, postmortems) as an MCP tool your AI agent can call in the middle of a task |
+| [sunset](https://github.com/vikasrkarjigi/sunset) | An agent that rewrites legacy scripts and then proves the rewrite matches the original, byte for byte |
+| [latenseer-uq-research](https://github.com/vikasrkarjigi/latenseer-uq-research) | Research on how well a latency prediction model's confidence holds up when its assumptions go wrong |
 
-### Education
+### My toolbox
 
-- **Master of Applied Science, Data Science**, Illinois Institute of Technology, Chicago (GPA 4.0/4.0), 2024 – 2026
-- **B.E., Electronics and Communication**, RV College of Engineering, Bengaluru, 2018 – 2022
+```python
+vikas = {
+    "languages":    ["Python", "TypeScript", "SQL", "Java"],
+    "agents":       ["LangGraph", "LangChain", "MCP", "tool calling", "RAG", "evals", "guardrails"],
+    "models":       ["OpenAI", "Claude", "Azure OpenAI", "Gemini", "vLLM", "Hugging Face", "PyTorch"],
+    "backend":      ["FastAPI", "Node.js", "Next.js", "React", "PostgreSQL", "Pinecone"],
+    "infra":        ["AWS", "Docker", "Kubernetes", "Modal", "GitHub Actions", "MLflow", "Airflow"],
+    "education":    ["M.A.S. Data Science, Illinois Tech (4.0)", "B.E. Electronics and Communication, RVCE"],
+    "off_the_clock": ["chess", "guitar"],
+}
+```
 
----
+### Let's talk
 
-<p align="center"><i>Open to AI Engineer, Data Scientist, Forward Deployed Engineer, Solutions Engineer, and Software Engineer roles. The fastest way to reach me is <a href="mailto:vikasravikarjigi26@gmail.com">email</a>.</i></p>
+I'm looking for roles as an **AI Engineer, Data Scientist, Forward Deployed Engineer, Solutions Engineer, or Software Engineer**. If you're hiring for one of those, or you're working on something hard with AI and want another pair of hands, send me an [email](mailto:vikasravikarjigi26@gmail.com). That's the fastest way to reach me.
