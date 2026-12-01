@@ -14,7 +14,7 @@
 
 ### The short version
 
-I've spent a little over three years writing software that other people depend on. It started at Boeing, where I built backend services and a search tool that engineers used every day. Since then I've built AI agents at two startups, trained models on a GPU cluster at Illinois Tech, and right now I'm a contractor at OpenAI working with robot sensor data.
+I've spent a little over three years writing software that other people depend on. It started at Boeing, where I built backend services and a search tool that engineers used every day. Since then I've built AI agents at two startups, trained models on a GPU cluster at Illinois Tech, and most recently wrapped up a contract at OpenAI working with robot sensor data. Today I'm an AI Engineer at PerkFlow.
 
 One thing I've learned along the way: an AI system is only as good as the way you test it. So before I trust what a model says, I build the eval set and the guardrails around it.
 
@@ -41,11 +41,12 @@ timeline
         2025 : Machine Learning Engineer at Illinois Tech
              : AI Engineer at Souloxy
     section 🏆 Big year
-        2026 : AI Engineer at PerkFlow
+        2026 : Joined PerkFlow as an AI Engineer
              : First place at the Anthropic Claude Builders Hackathon
              : Graduated with a 4.0 GPA
+             : Data Specialist contract at OpenAI, Aug to Nov
     section 🚀 Now
-        Today : Data Specialist at OpenAI
+        Today : AI Engineer at PerkFlow
 ```
 
 ### Hiring? Pick the role you're filling 👇
@@ -107,7 +108,8 @@ Most of my work starts with someone else's messy data and a real problem: clinic
 ### Things I've built
 
 **OpsLens MCP** 🏆 · *First place, Anthropic Claude Builders Hackathon 2026*<br/>
-Five agents work together to find out why a piece of industrial equipment failed. They can only touch the outside world through a safety gateway written in plain Python, so the model can never talk its way past a safety rule.
+Five agents work together to find out why a piece of industrial equipment failed. They can only touch the outside world through a safety gateway written in plain Python, so the model can never talk its way past a safety rule.<br/>
+[Live demo](https://opslens-mcp.vercel.app) · [Code](https://github.com/vikasrkarjigi/opslens-mcp)
 
 **Agentic Code Review Pipeline**<br/>
 A pull request reviewer built with LangGraph and MCP. It runs static analysis, searches past issues, and caught 68% of bugs across 200 real PRs. Each review takes under 45 seconds and costs about four cents.
