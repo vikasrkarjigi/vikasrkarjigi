@@ -1,83 +1,67 @@
+<h1 align="center">Hi, I'm Vikas Ravikumar Karjigi</h1>
 
-# 👋 Hey there! I'm Vikas Ravikumar Karjigi
+<p align="center">
+  <b>AI Engineer</b> · Agentic systems · RAG · LLM inference · Production ML<br/>
+  San Francisco Bay Area · M.A.S. Data Science, Illinois Tech (GPA 4.0)
+</p>
 
-🎓 Master's in Data Science @ Illinois Institute of Technology (GPA: 4.0/4.0)  
-💼 Ex-Boeing | Data Scientist | Data Analyst | Data Engineer | Machine Learning Enthusiast  
-📍 Turning data into decisions — one pipeline, model, and dashboard at a time.
-
----
-
-## 🚀 About Me
-
-I'm a data enthusiast with 2+ years of experience in developing scalable platforms, automating ETL workflows, and creating intelligent solutions that deliver real-world impact. My projects and professional work span predictive analytics, real-time dashboards, machine learning, and cloud-based data engineering pipelines. I love solving complex data problems and turning raw data into actionable intelligence.
-
-My experience spans:
-- 2+ years at Boeing crafting high-performance platforms with predictive analytics.
-- Projects that fuse data science, visualization, and cloud engineering.
-- A track record of **performance boosts** — from 98% faster processing to 25% improved query efficiency.
+<p align="center">
+  <a href="https://vkarjigi-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/vikasrkarjigi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:vikasravikarjigi26@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 ---
 
-## 🛠️ Skills & Expertise
+### About me
 
-| Area               | Tools & Tech                                                                 |
-|--------------------|------------------------------------------------------------------------------|
-| **Languages**      | Python, R, SQL, Bash, Java                                                   |
-| **ML & Analysis**  | Pandas, NumPy, Scikit-learn, TensorFlow, Statsmodels                         |
-| **Visualization**  | Power BI, Tableau, Matplotlib, Plotly, Seaborn                               |
-| **Cloud & Big Data** | AWS (S3, EC2, Lambda, Glue), Apache Kafka, Spark, Docker, Linux             |
-| **Databases**      | MySQL, PostgreSQL, MongoDB, DynamoDB                                         |
-| **Other Tools**    | Git, Excel, Jupyter, GitHub Actions                                          |
+I build AI systems that hold up in production: tool-calling agents, retrieval pipelines, and self-hosted LLM inference, each backed by an evaluation harness and guardrails. I have 3+ years of experience across Boeing, two AI startups, and graduate research, and I won **First Place at the Anthropic Claude Builders Hackathon 2026**.
 
----
+I care about the parts of AI engineering that usually get skipped: measuring whether answers are grounded, stopping a model from taking unsafe actions, and shipping systems that other engineers can run.
 
-## 💼 Experience Highlights
+### Experience
 
-### 🛫 Boeing India — *Programmer Analyst* (2022–2024)
-- ⏱️ **98% faster processing** via algorithmic optimization and parallelism.
-- 📊 **25% boost in database performance** through advanced SQL tuning.
-- 🔐 Resolved **500+ security issues** and led team-wide secure coding initiatives.
+| Role | Company | Dates |
+| --- | --- | --- |
+| Data Specialist (Contract) | OpenAI, via Apex Systems | Aug 2026 – Present |
+| AI Engineer | PerkFlow | Feb 2026 – Present |
+| AI Engineer | Souloxy | Oct 2025 – Jan 2026 |
+| ML research and forecasting | Illinois Institute of Technology | Jun 2025 – May 2026 |
+| ML and backend engineering | The Boeing Company | Aug 2022 – Jul 2024 |
 
-### 🏐 Open Avenues Foundation — *Data Science Consultant* (2024)
-- Built an **automated volleyball highlight system** with OpenCV + SVM (88% F1 score).
-- Achieved **30% noise reduction** using statistical smoothing techniques.
-- Delivered a **complete video pipeline** for real-time sports content.
+**Highlights**
 
----
+- **PerkFlow:** Shipped a tool-calling Slack agent over live company data that reached **97% grounded answers** on a 403-query eval suite. Deployed **Gemma 4 on vLLM** (Modal A10G) behind an OpenAI-compatible FastAPI endpoint, growing internal AI usage **38%**. Ran a ranking A/B test that lifted feature adoption **18%**.
+- **Souloxy:** Built an agentic clinical RAG assistant with LangGraph over **8,000 guidelines** in Pinecone, cutting clinician time-to-answer **60%**. Added a guardrail agent that checks each answer against its sources, cutting hallucinations **72%**.
+- **Illinois Tech:** Forecasting models that use Mistral and Llama embeddings as features, beating LSTM baselines by **35%** across 25 walk-forward windows. Tracked 300 Optuna trials in MLflow.
+- **Boeing:** Built production Python services and ML pipelines on AWS, and a shared model evaluation framework adopted by five teams across three programs, saving **$60K a year**.
 
-## 🔍 Spotlight Projects
+### Featured work
 
-### 💹 Real-Time Stock Market Insights  
-A real-time data pipeline using **Apache Kafka + AWS DynamoDB** to analyze high-frequency stock trends.  
-📈 *From ingestion to dashboard — 100% serverless.*
+- **OpsLens MCP** 🏆 *First Place, Anthropic Claude Builders Hackathon 2026*: a five-agent root cause analysis system for industrial incidents, built on the Model Context Protocol. A deterministic safety gateway sits between the agents and every tool call.
+- **Agentic Code Review Pipeline**: a PR reviewer built with LangGraph and MCP that combines static analysis, RAG, and issue search, and finishes each review in under 45 seconds.
 
-### ⚰️ Forecasting U.S. Mortality (CDC Data)  
-SARIMA-based time series forecasting on U.S. mortality data (1999–2018).  
-📉 *R² = 0.88 | SMAPE < 4% | Residuals pass all diagnostics.*
+**Also on my GitHub**
 
-### 🏐 AI Volleyball Highlights  
-Automatically generate highlight reels from full-match videos using ML + OpenCV.  
-🎬 *Optimized for real-time deployment and professional output.*
+- [`hindsight`](https://github.com/vikasrkarjigi/hindsight): your team's engineering history (commits, PRs, postmortems) exposed as an MCP tool, with hybrid vector and lexical search on MongoDB Atlas.
+- [`sunset`](https://github.com/vikasrkarjigi/sunset): a legacy-script modernization agent that proves a rewrite is correct by diffing outputs in isolated sandboxes.
+- [`latenseer-uq-research`](https://github.com/vikasrkarjigi/latenseer-uq-research): calibration and uncertainty research on LatenSeer (SoCC 2023) under distribution shift.
 
-### 🏏 Cricket Analytics Dashboard  
-Scraped match data from 1000+ T20 games to generate interactive **Power BI dashboards**.  
-📊 *Reduced decision time by 50% for selectors and analysts.*
+### Tech stack
 
----
+| | |
+| --- | --- |
+| **Agentic AI** | AI agents, multi-agent systems, tool calling, MCP, LangGraph, LangChain, RAG, LLM evaluation, guardrails |
+| **LLMs and ML** | OpenAI, Anthropic Claude, Azure OpenAI, Gemini, vLLM, Hugging Face, PyTorch, Pinecone, scikit-learn |
+| **Languages** | Python, TypeScript, SQL, Java |
+| **Backend** | FastAPI, Node.js, Next.js, React, PostgreSQL, REST APIs |
+| **Infra and MLOps** | AWS, Docker, Kubernetes, Modal, GitHub Actions, GitLab CI/CD, MLflow, Airflow, Langfuse |
 
-## 📈 GitHub Activity
+### Education
 
-![Vikas's GitHub stats](https://github-readme-stats.vercel.app/api?username=vikasrkarjigi&show_icons=true&theme=default)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vikasrkarjigi&layout=compact)
+- **Master of Applied Science, Data Science**, Illinois Institute of Technology, Chicago (GPA 4.0/4.0), 2024 – 2026
+- **B.E., Electronics and Communication**, RV College of Engineering, Bengaluru, 2018 – 2022
 
 ---
 
-## 🌐 Let’s Connect!
-
-- 📧 **Email**: vkarjigi@hawk.iit.edu  
-- 💼 **LinkedIn**: [linkedin.com/in/vikas-r-karjigi-309a6116a](https://www.linkedin.com/in/vikas-r-karjigi-309a6116a/)  
-- 🧠 Always open to collaborations, data challenges, or coffee chats!
-
----
-
-_“Data is a story — I build the tools to tell it.”_
+<p align="center"><i>Open to AI Engineer and Applied ML roles. The fastest way to reach me is <a href="mailto:vikasravikarjigi26@gmail.com">email</a>.</i></p>
