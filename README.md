@@ -120,6 +120,16 @@ A pull request reviewer built with LangGraph and MCP. It runs static analysis, s
 | [sunset](https://github.com/vikasrkarjigi/sunset) | An agent that rewrites legacy scripts and then proves the rewrite matches the original, byte for byte |
 | [latenseer-uq-research](https://github.com/vikasrkarjigi/latenseer-uq-research) | Research on how well a latency prediction model's confidence holds up when its assumptions go wrong |
 
+### Trophy shelf 🏆
+
+| | |
+| --- | --- |
+| 🥇 | **First Place, Best Overall** at the Anthropic Claude Builders Hackathon 2026 (Illinois Tech) |
+| 🥈 | **Second Place** at HackWithChicago 3.0, hosted at Microsoft Chicago, out of 15 teams in 8 hours. The theme was thoughtful agents for better healthcare |
+| 🎓 | **Academic Excellence Award** from the Department of Applied Mathematics and Computer Science, Illinois Tech |
+| 🧑‍🏫 | **Outstanding Teaching Assistant Award**, five times in a row, Illinois Tech |
+| 🔑 | Inducted into **Upsilon Pi Epsilon**, the international honor society for computing |
+
 ### My toolbox
 
 ```python
@@ -136,4 +146,4 @@ vikas = {
 
 ### Let's talk
 
-I'm looking for roles as an **AI Engineer, Data Scientist, Forward Deployed Engineer, Solutions Engineer, or Software Engineer**. If you're hiring for one of those, or you're working on something hard with AI and want another pair of hands, send me an [email](mailto:vikasravikarjigi26@gmail.com). That's the fastest way to reach me.
+I'm looking for roles as an **AI Engineer, Data Scientist, Forward Deployed Engineer, Solutions Engineer, or Software Engineer**. If you're hiring for one of those, or you're working on something hard with AI and want another pair of hands, send me an [email](mailto:vikasravikarjigi26@gmail.com). That's the fastest way to reach me, and I'm happy to relocate.
